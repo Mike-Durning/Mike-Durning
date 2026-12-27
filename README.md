@@ -10,3 +10,8 @@ My Kyria was my first soldering project. I later modified the firmware to give k
   <br>
   <em>OLED display · Controller solder joints · Tenting puck</em>
 </p>
+
+**[BSSID Geolocation and Mapping](https://github.com/Mike-Durning/BSSID-Geolocation-and-Mapping)** · Python, Polars\
+When I started mapping Wi-Fi access points, my searches kept returning the same ones. I changed the mapper to trace the edge of the area it had already covered and use that boundary to choose where to search next.
+
+[Watch the map grow from 7,200 to 8,750 BSSIDs on YouTube](https://www.youtube.com/watch?v=GWkomcH9h6g)
